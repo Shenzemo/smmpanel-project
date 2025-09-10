@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>New Order - SMMBoost</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header>
+        <h1>SMMBoost</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="new-order.html">New Order</a>
+            <a href="orders.html">My Orders</a>
+            <a href="#" id="logout-btn">Logout</a>
+        </nav>
+    </header>
+    <main class="auth-container">
+        <h2>Place New Order</h2>
+        <form id="order-form">
+            <select id="service-select" required>
+                <option value="">Select a Service</option>
+            </select>
+            <input type="url" id="link" placeholder="https://www.instagram.com/p/..." required>
+            <input type="number" id="quantity" placeholder="Quantity" min="1" required>
+            <button type="submit">Place Order</button>
+        </form>
+    </main>
+    <script src="assets/main.js"></script>
+</body>
+</html>
